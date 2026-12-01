@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 134" width="600" height="134" role="img" aria-labelledby="roby-media-logo-title">
+  <title id="roby-media-logo-title">ROBY.MEDIA</title>
+  <defs>
+    <filter id="roby-media-logo-glow" x="-6%" y="-40%" width="112%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="8" result="blur"/>
+      <feFlood flood-color="#a5a5a5" flood-opacity="0.94"/>
+      <feComposite in2="blur" operator="in" result="glow"/>
+      <feMerge>
+        <feMergeNode in="glow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- The letters and the bar under them are one even-odd shape: each letter shows white above the bar and is cut out of it below. -->
+  <path filter="url(#roby-media-logo-glow)" fill="#fff" fill-rule="evenodd" stroke="#6b6b6b" stroke-width="1" stroke-linejoin="round" d="
+    M21.1 55.6H572.9V106.6H21.1Z
+    M28.1 21.8H54.2A20 20 0 0 1 74.2 41.8V45C74.2 52 71 56.6 65.3 59.9L74.9 90H57L48.6 62.6H45.2V90H28.1Z
+    M45.2 37H51.4A6.2 6.2 0 0 1 51.4 49.4H45.2Z
+    M81.65 55.6A35.25 35.25 0 1 1 152.15 55.6A35.25 35.25 0 1 1 81.65 55.6Z
+    M99.1 55.6A17.8 18.4 0 1 0 134.7 55.6A17.8 18.4 0 1 0 99.1 55.6Z
+    M162.4 21.8H185A20 20 0 0 1 205 41.8C205 49 203.5 53.5 201.1 55.6C204.5 57.5 206.9 61.5 206.9 66V70A20 20 0 0 1 186.9 90H162.4Z
+    M179.4 36.8H182.8A5.9 5.9 0 0 1 182.8 48.6H179.4Z
+    M179.4 62.4H184.1A5 5 0 0 1 184.1 72.4H179.4Z
+    M211.2 21.8H228.9L234.6 39.7L240.3 21.8H257.6L243 56.6V90H226.2V56.6Z
+    M263.85 81.6A9 9 0 1 1 281.85 81.6A9 9 0 1 1 263.85 81.6Z
+    M291.8 90V41.8A22.3 22.3 0 0 1 328 24.36A22.3 22.3 0 0 1 364.2 41.8V90H347.5V41.2A5.6 5.6 0 0 0 336.3 41.2V90H319.5V41.2A5.5 5.5 0 0 0 308.5 41.2V90Z
+    M376.9 21.8H416.2V37H394.1V48.5H412.6V62.2H394.1V73H416.1V90H376.9Z
+    M425.8 21.8H449.5A34.1 34.1 0 0 1 449.5 90H425.8Z
+    M442.9 37H449.5A16.5 18 0 0 1 449.5 73H442.9Z
+    M493.6 21.8H510.9V90H493.6Z
+    M522.1 90V42.1A22.3 22.3 0 0 1 566.7 42.1V90H549.6V79.8H539.15V90Z
+    M539.15 41.45A5.25 5.25 0 0 1 549.65 41.45V65.3H539.15Z"/>
+</svg>
